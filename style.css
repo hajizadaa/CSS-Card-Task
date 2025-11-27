@@ -1,0 +1,54 @@
+.cold .main-frame{
+    width: 275px;
+    height: 300px;
+    background-color: rgb(69, 160, 251);
+    border: 1.5px solid black;
+    border-radius: 7px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 265px;
+}
+
+.image{
+    width: 70%;
+    margin-top: 15px;
+    margin-left: 13px;
+    border-radius: 5px;
+    width: 250px;
+    height: 115px;
+    box-shadow: 0px 0px 15px 0px;
+}
+.cold .main-frame .cold-word{
+    font-family: 'Iceberg';
+    font-size: 2.5vw;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.below-text{
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    margin-top: 18px;
+}
+.side-line{
+    height: 25px;
+    width: 3px;
+    background-color: black;
+}
+
+.text{
+    margin-top: 4px;
+    font-family: 'Iceberg';
+}
+
+.button{
+    font-family: 'Iceberg';
+    background-color: rgb(69, 160, 251);
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 10px 95px;
+    margin-left: 15px;
+    margin-top: 18px;
+    box-shadow: 0px 1px 0px 1px;  
+}
